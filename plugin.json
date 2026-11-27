@@ -87,9 +87,257 @@
       "publication": {
         "release_notes": "Improved Spanish and English discovery, first-use prompts and sourced result guidance across Spain utilities. No new data access, payment features or background monitoring.",
         "translations": {
+          "am": {
+            "subtitle": "የስፔን ንብረት እና Catastro",
+            "description": "የካዳስትራል ማጣቀሻን በስፔን ውስጥ ወደ ግልጽ የንብረት መረጃ ወረቀት ይቀይሩ። ሲገኝ የህዝብ የተመዘገበ አጠቃቀምን፣ የግንባታ ስፋትን፣ የቦታ ስፋትን እና የግንባታ ዓመትን እንዲሁም EPSG:4326 ኬንትሮስና ኬክሮስ ማጣቀሻ ነጥብን ይፈልጉ። ኦፊሴላዊ የምንጭ አገናኞችን ይይዛል እና ገላጭ እውነታዎችን ከመጋጠሚያ አገልግሎት ውጤቶች ይለያል። ይህ ፍለጋ በመንገድ አድራሻ አይፈልግም፣ ባለቤቶችን አይለይም፣ የባለቤትነት መብትን ወይም ድንበሮችን አያረጋግጥም፣ ንብረትን አይገምትም እንዲሁም የግንባታ ፈቃድን አያጸድቅም። ናቫራ እና የባስክ አገር የተለዩ የCatastro ስርዓቶችን ይጠቀማሉ።"
+          },
+          "ar": {
+            "subtitle": "عقارات إسبانيا وCatastro",
+            "description": "حوّل المرجع المساحي إلى بطاقة بيانات واضحة للعقار في إسبانيا. ابحث عن الاستخدام المسجل العام والمساحة المبنية ومساحة القطعة وسنة البناء عند توفرها، بالإضافة إلى نقطة مرجعية بخط الطول والعرض وفق EPSG:4326. يحافظ على الروابط الرسمية ويميّز الحقائق الوصفية عن نتائج خدمة الإحداثيات. لا يبحث هذا الاستعلام بعنوان الشارع، ولا يحدد الملاك، ولا يوثّق الملكية أو الحدود، ولا يقيّم العقار ولا يؤكد تراخيص البناء. وتستخدم نافارا وإقليم الباسك نظامي Catastro منفصلين."
+          },
+          "bg-BG": {
+            "subtitle": "Имоти и Catastro в Испания",
+            "description": "Превърнете кадастралния номер в ясна справка за имот в Испания. Проверете публично вписаното предназначение, застроената площ, площта на парцела и годината на построяване, когато са налични, плюс референтна точка с географска дължина и ширина EPSG:4326. Запазва официалните източници и разграничава описателните данни от координатната услуга. Справката не търси по улица, не установява собственици, не удостоверява собственост или граници, не оценява имота и не потвърждава строителни разрешения. Навара и Страната на баските имат отделни системи Catastro."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের সম্পত্তি ও Catastro",
+            "description": "ক্যাডাস্ট্রাল রেফারেন্স দিয়ে স্পেনের সম্পত্তির স্পষ্ট তথ্যপত্র তৈরি করুন। উপলব্ধ থাকলে নিবন্ধিত ব্যবহার, নির্মিত আয়তন, জমির আয়তন ও নির্মাণ সাল এবং EPSG:4326 দ্রাঘিমাংশ ও অক্ষাংশের রেফারেন্স বিন্দু দেখুন। সরকারি উৎসের লিংক সংরক্ষণ করে এবং বর্ণনামূলক তথ্য থেকে স্থানাঙ্ক সেবার ফলাফল আলাদা করে। এই অনুসন্ধানে রাস্তার ঠিকানায় খোঁজা যায় না, মালিক শনাক্ত হয় না, মালিকানা বা সীমানা প্রত্যয়ন হয় না, সম্পত্তির মূল্যায়ন বা নির্মাণ অনুমতি নিশ্চিত করা হয় না। নাভারা ও বাস্ক কান্ট্রিতে আলাদা Catastro ব্যবস্থা রয়েছে।"
+          },
+          "bs-BA": {
+            "subtitle": "Nekretnine i Catastro Španije",
+            "description": "Pretvorite katastarsku oznaku u jasan pregled podataka o nekretnini u Španiji. Provjerite javno evidentiranu namjenu, izgrađenu površinu, površinu parcele i godinu gradnje kada su dostupni, uz referentnu tačku s geografskom dužinom i širinom EPSG:4326. Čuva službene izvore i razdvaja opisne podatke od rezultata servisa koordinata. Pretraga ne radi po adresi ulice, ne otkriva vlasnike, ne potvrđuje vlasništvo ni međe, ne procjenjuje vrijednost niti potvrđuje građevinske dozvole. Navara i Baskija imaju odvojene Catastro sisteme."
+          },
+          "ca-ES": {
+            "subtitle": "Immobles i Catastro a Espanya",
+            "description": "Converteix una referència cadastral en una fitxa clara d'un immoble a Espanya. Consulta l'ús registrat públic, la superfície construïda, la superfície de parcel·la i l'any de construcció quan constin, a més d'un punt de referència amb longitud i latitud EPSG:4326. Conserva els enllaços oficials i distingeix les dades descriptives dels resultats de coordenades. La consulta no cerca per adreça postal, identifica propietaris, certifica titularitat o límits, tassa l'immoble ni confirma llicències urbanístiques. Navarra i el País Basc tenen sistemes de Catastro separats."
+          },
+          "cs-CZ": {
+            "subtitle": "Reality a Catastro Španělska",
+            "description": "Převeďte katastrální referenci na přehledný list údajů o nemovitosti ve Španělsku. Vyhledejte veřejně evidované využití, zastavěnou plochu, výměru parcely a rok výstavby, pokud jsou k dispozici, spolu s referenčním bodem zeměpisné délky a šířky EPSG:4326. Zachovává oficiální odkazy a odlišuje popisné údaje od služby souřadnic. Vyhledávání nepodporuje vyhledání podle adresy, neurčuje vlastníky, nepotvrzuje vlastnictví ani hranice, neoceňuje nemovitost a nepotvrzuje stavební povolení. Navarra a Baskicko mají samostatné systémy Catastro."
+          },
+          "da-DK": {
+            "subtitle": "Ejendom og Catastro i Spanien",
+            "description": "Omdan en matrikelreference til et klart faktaark for en ejendom i Spanien. Slå offentligt registreret anvendelse, bebygget areal, grundareal og byggeår op, når det findes, samt et referencepunkt med længde- og breddegrad i EPSG:4326. Bevarer officielle kildelinks og adskiller beskrivende fakta fra koordinattjenestens resultater. Opslaget søger ikke på gadeadresse, identificerer ikke ejere, attesterer ikke adkomst eller skel, vurderer ikke ejendomme og bekræfter ikke byggetilladelser. Navarra og Baskerlandet har særskilte Catastro-systemer."
+          },
+          "de-DE": {
+            "subtitle": "Immobilien & Catastro Spanien",
+            "description": "Wandeln Sie eine Katasterreferenz in ein klares Immobilien-Datenblatt für Spanien um. Rufen Sie öffentlich eingetragene Nutzung, bebaute Fläche, Grundstücksfläche und Baujahr ab, sofern verfügbar, plus einen Referenzpunkt mit EPSG:4326-Längen- und Breitengrad. Offizielle Quellenlinks bleiben erhalten, und beschreibende Fakten werden von Koordinatenergebnissen getrennt. Die Abfrage sucht nicht nach Straßenadressen, nennt keine Eigentümer, bescheinigt weder Eigentum noch Grenzen, bewertet keine Objekte und bestätigt keine Baugenehmigungen. Navarra und das Baskenland nutzen eigene Catastro-Systeme."
+          },
+          "el-GR": {
+            "subtitle": "Ακίνητα και Catastro Ισπανίας",
+            "description": "Μετατρέψτε έναν κτηματολογικό κωδικό σε σαφές δελτίο στοιχείων ακινήτου στην Ισπανία. Αναζητήστε τη δημόσια καταγεγραμμένη χρήση, τη δομημένη επιφάνεια, το εμβαδόν οικοπέδου και το έτος κατασκευής όταν διατίθενται, καθώς και σημείο αναφοράς γεωγραφικού μήκους και πλάτους EPSG:4326. Διατηρεί επίσημους συνδέσμους και διακρίνει τα περιγραφικά στοιχεία από τα αποτελέσματα συντεταγμένων. Δεν αναζητά κατά διεύθυνση, δεν ταυτοποιεί ιδιοκτήτες, δεν πιστοποιεί κυριότητα ή όρια, δεν εκτιμά αξία και δεν επιβεβαιώνει πολεοδομικές άδειες. Η Ναβάρα και η Χώρα των Βάσκων έχουν ξεχωριστά συστήματα Catastro."
+          },
+          "es-419": {
+            "subtitle": "Inmuebles y Catastro en España",
+            "description": "Consulta datos públicos de un inmueble en España mediante su referencia catastral. Obtén uso registrado, superficie construida, superficie de parcela y año de construcción cuando consten, además de un punto de referencia con longitud y latitud EPSG:4326. Conserva enlaces oficiales y distingue los datos descriptivos de la consulta de coordenadas. No busca por dirección postal, no identifica propietarios, no certifica titularidad ni linderos, no valúa el inmueble ni confirma permisos urbanísticos. Navarra y el País Vasco tienen sistemas de Catastro independientes."
+          },
           "es-ES": {
             "subtitle": "Inmuebles y Catastro de España",
             "description": "Consulta datos públicos de un inmueble en España mediante su referencia catastral. Obtén uso, superficie construida, superficie de parcela y año de construcción cuando consten, además de un punto de referencia con longitud y latitud EPSG:4326. Incluye fuentes oficiales y disponibilidad de cada consulta. Sirve para contrastar descripciones y preparar una ficha catastral. No identifica propietarios, certifica titularidad o lindes, tasa el inmueble ni confirma licencias urbanísticas. Navarra y País Vasco tienen sistemas catastrales separados."
+          },
+          "et-EE": {
+            "subtitle": "Hispaania kinnisvara, Catastro",
+            "description": "Muutke katastriviide selgeks Hispaania kinnisvara teabeleheks. Vaadake avalikult registreeritud kasutust, ehitatud pinda, krundi pindala ja ehitusaastat, kui need on saadaval, ning EPSG:4326 pikkus- ja laiuskraadiga tugipunkti. Säilitab ametlikud allikalingid ning eristab kirjeldavad andmed koordinaaditeenuse tulemustest. Päring ei otsi tänavaaadressi järgi, ei tuvasta omanikke, ei kinnita omandiõigust ega piire, ei hinda vara ega kinnita ehituslubasid. Navarral ja Baskimaal on eraldi Catastro süsteemid."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan kiinteistöt, Catastro",
+            "description": "Muunna kiinteistötunnus selkeäksi espanjalaisen kiinteistön tietokortiksi. Hae julkisesti rekisteröity käyttötarkoitus, rakennettu ala, tontin pinta-ala ja rakennusvuosi saatavuuden mukaan sekä EPSG:4326-pituus- ja leveysastepiste. Viralliset lähdelinkit säilyvät, ja kuvailevat tiedot erotetaan koordinaattipalvelun tuloksista. Haku ei toimi katuosoitteella, ei tunnista omistajia, ei vahvista omistusoikeutta tai rajoja, ei arvioi arvoa eikä vahvista rakennuslupia. Navarralla ja Baskimaalla on erilliset Catastro-järjestelmät."
+          },
+          "fr-CA": {
+            "subtitle": "Immobilier et Catastro Espagne",
+            "description": "Transformez une référence cadastrale en fiche d'information claire pour un bien immobilier en Espagne. Consultez l'usage public enregistré, la surface bâtie, la surface de parcelle et l'année de construction lorsqu'elles sont disponibles, ainsi qu'un point de référence en longitude et latitude EPSG:4326. Conserve les liens officiels et distingue les données descriptives des résultats de coordonnées. Cette recherche ne fonctionne pas par adresse civique, n'identifie pas les propriétaires, ne certifie ni titre ni limites, n'évalue pas le bien et ne confirme aucun permis. La Navarre et le Pays basque ont des systèmes de Catastro distincts."
+          },
+          "fr-FR": {
+            "subtitle": "Immobilier et Catastro Espagne",
+            "description": "Transformez une référence cadastrale en fiche claire pour un bien immobilier en Espagne. Consultez l'usage public enregistré, la surface bâtie, la surface de parcelle et l'année de construction lorsqu'elles sont disponibles, ainsi qu'un point de repère en longitude et latitude EPSG:4326. Conserve les liens officiels et distingue les faits descriptifs des résultats du service de coordonnées. Cette recherche ne s'effectue pas par adresse, n'identifie pas les propriétaires, ne certifie ni titre ni bornage, n'estime pas la valeur et ne confirme aucun permis. La Navarre et le Pays basque disposent de systèmes de Catastro distincts."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેન મિલકત અને Catastro",
+            "description": "કેડસ્ટ્રલ સંદર્ભને સ્પેનની મિલકતની સ્પષ્ટ માહિતી પત્રિકામાં ફેરવો. ઉપલબ્ધ હોય ત્યારે નોંધાયેલ ઉપયોગ, બાંધકામ ક્ષેત્રફળ, પ્લોટનું ક્ષેત્રફળ અને બાંધકામ વર્ષ સાથે EPSG:4326 રેખાંશ અને અક્ષાંશનો સંદર્ભ બિંદુ જુઓ. સત્તાવાર સ્ત્રોત લિંક્સ જાળવે છે અને વર્ણનાત્મક માહિતીને કોઓર્ડિનેટ પરિણામોથી અલગ રાખે છે. આ શોધ શેરીના સરનામાથી શોધતી નથી, માલિકોને ઓળખતી નથી, માલિકી કે સીમાઓ પ્રમાણિત કરતી નથી, મૂલ્યાંકન કરતી નથી કે બાંધકામ મંજૂરીની પુષ્ટિ કરતી નથી. નાવારા અને બાસ્ક દેશમાં અલગ Catastro સિસ્ટમ છે."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन संपत्ति और Catastro",
+            "description": "कैडस्ट्रल संदर्भ के ज़रिए स्पेन की संपत्ति का स्पष्ट विवरण पत्र प्राप्त करें। उपलब्ध होने पर सार्वजनिक दर्ज उपयोग, निर्मित क्षेत्रफल, भूखंड क्षेत्रफल और निर्माण वर्ष के साथ EPSG:4326 देशांतर व अक्षांश का संदर्भ बिंदु देखें। आधिकारिक स्रोत लिंक सुरक्षित रखता है और वर्णनात्मक तथ्यों को निर्देशांक सेवा के परिणामों से अलग दर्शाता है। यह खोज सड़क के पते से खोज नहीं करती, मालिकों की पहचान नहीं करती, स्वामित्व या सीमाओं को प्रमाणित नहीं करती, संपत्ति का मूल्यांकन नहीं करती और न ही निर्माण अनुमति की पुष्टि करती है। नवारा और बास्क कंट्री में अलग Catastro प्रणालियाँ हैं।"
+          },
+          "hr-HR": {
+            "subtitle": "Španj. nekretnine i Catastro",
+            "description": "Pretvorite katastarsku oznaku u jasan pregled podataka o nekretnini u Španjolskoj. Provjerite javno upisanu namjenu, izgrađenu površinu, površinu čestice i godinu izgradnje kada su dostupni, uz referentnu točku zemljopisne dužine i širine EPSG:4326. Zadržava službene poveznice i razlikuje opisne podatke od rezultata servisa koordinata. Pretraga ne radi po uličnoj adresi, ne otkriva vlasnike, ne potvrđuje vlasništvo ni međe, ne procjenjuje vrijednost niti potvrđuje građevinske dozvole. Navara i Baskija imaju odvojene Catastro sustave."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyol ingatlan és Catastro",
+            "description": "Alakítsa a kataszteri hivatkozást áttekinthető spanyolországi ingatlan-adatlappá. Kérdezze le a nyilvántartott használati módot, a beépített területet, a telekterületet és az építés évét, ha elérhető, valamint egy EPSG:4326 hosszúsági és szélességi referenciapontot. Megőrzi a hivatalos forráslinkeket, és elkülöníti a leíró adatokat a koordináta-szolgáltatás eredményeitől. A keresés nem működik utcanév alapján, nem azonosít tulajdonosokat, nem tanúsít tulajdonjogot vagy telekhatárt, nem értékeli az ingatlant, és nem igazol építési engedélyt. Navarrában és Baszkföldön külön Catastro-rendszer működik."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի գույք և Catastro",
+            "description": "Վերածեք կադաստրային հղումը Իսպանիայի անշարժ գույքի հստակ տեղեկագրի։ Ստուգեք հրապարակային գրանցված նշանակությունը, կառուցապատված մակերեսը, հողամասի մակերեսը և կառուցման տարին, երբ առկա են, ինչպես նաև EPSG:4326 երկայնության և լայնության հենակետը։ Պահպանում է պաշտոնական հղումները և տարանջատում է նկարագրական փաստերը կոորդինատային ծառայության արդյունքներից։ Այս որոնումը չի փնտրում փողոցի հասցեով, չի բացահայտում սեփականատերերին, չի հաստատում սեփականության իրավունքը կամ սահմանները, չի գնահատում գույքը։ Նավառան և Բասկերի երկիրը ունեն առանձին Catastro համակարգեր։"
+          },
+          "id-ID": {
+            "subtitle": "Properti & Catastro Spanyol",
+            "description": "Ubah referensi kadaster menjadi lembar fakta properti yang jelas untuk Spanyol. Cek penggunaan tercatat publik, luas bangunan, luas lahan, dan tahun pembangunan bila tersedia, ditambah titik referensi bujur dan lintang EPSG:4326. Menyertakan tautan sumber resmi dan memisahkan fakta deskriptif dari hasil layanan koordinat. Pencarian ini tidak mencari berdasarkan alamat jalan, tidak mengidentifikasi pemilik, tidak mengesahkan hak milik atau batas lahan, tidak menilai properti, dan tidak memastikan izin bangunan. Navarra dan País Vasco memakai sistem Catastro terpisah."
+          },
+          "is-IS": {
+            "subtitle": "Spænskar eignir og Catastro",
+            "description": "Breyttu fasteignatilvísun í skýrt upplýsingablað um eign á Spáni. Flettu upp opinberri skráðri notkun, byggðu flatarmáli, lóðarstærð og byggingarári þegar það liggur fyrir, auk viðmiðunarpunkts með lengdar- og breiddargráðu í EPSG:4326. Heldur opinberum heimildatenglum og greinir lýsandi staðreyndir frá niðurstöðum hnitakerfisþjónustu. Uppflettingin leitar ekki eftir götuheiti, greinir ekki eigendur, staðfestir ekki eignarhald eða lóðamörk, metur ekki verðmæti og staðfestir ekki byggingarleyfi. Navarra og Baskaland nota aðskilin Catastro-kerfi."
+          },
+          "it-IT": {
+            "subtitle": "Immobili e Catastro in Spagna",
+            "description": "Trasforma un riferimento catastale in una scheda chiara di un immobile in Spagna. Consulta l'uso pubblico registrato, la superficie costruita, l'area della particella e l'anno di costruzione quando disponibili, oltre a un punto di riferimento in longitudine e latitudine EPSG:4326. Mantiene i link ufficiali e distingue i dati descrittivi dai risultati del servizio coordinate. La ricerca non funziona per indirizzo stradale, non identifica i proprietari, non certifica proprietà o confini, non valuta l'immobile e non conferma permessi edilizi. Navarra e Paesi Baschi hanno sistemi Catastro separati."
+          },
+          "ja-JP": {
+            "subtitle": "スペイン不動産・Catastro情報",
+            "description": "地籍参照番号からスペインの不動産概要シートを作成します。公開登録されている用途、延床面積、敷地面積、建築年（入手可能な場合）と、EPSG:4326の経度・緯度による基準点を照会します。公式ソースリンクを保持し、物件の記述事実と座標サービスの結果を区別します。住所検索、所有者の特定、権利や境界の証明、不動産評価、建築許可の確認には対応していません。ナバラ州およびバスク州は独自のCatastro制度を採用しています。"
+          },
+          "ka-GE": {
+            "subtitle": "უძრავი ქონება და Catastro",
+            "description": "გარდაქმენით საკადასტრო კოდი ესპანეთის უძრავი ქონების მკაფიო საინფორმაციო ფურცლად. ნახეთ საჯაროდ რეგისტრირებული დანიშნულება, ნაგებობის ფართობი, ნაკვეთის ფართობი და აშენების წელი ხელმისაწვდომობისას, ასევე EPSG:4326 გრძედისა და განედის საორიენტაციო წერტილი. ინარჩუნებს ოფიციალურ ბმულებს და განასხვავებს აღწერილობით ფაქტებს კოორდინატების შედეგებისგან. ძიება არ მუშაობს ქუჩის მისამართით, არ ადგენს მესაკუთრეებს, არ ადასტურებს საკუთრებას ან საზღვრებს და არ აფასებს ქონებას. ნავარასა და ბასკეთს აქვთ ცალკე Catastro სისტემები."
+          },
+          "kk": {
+            "subtitle": "Испания мүлкі және Catastro",
+            "description": "Кадастрлық нөмір арқылы Испаниядағы жылжымайтын мүлік туралы нақты анықтамалық парақ алыңыз. Қолжетімді болғанда жария тіркелген мақсатын, салынған ауданын, жер телімінің ауданын және салынған жылын, сондай-ақ EPSG:4326 бойынша бойлық пен ендік тірек нүктесін тексеріңіз. Ресми дереккөз сілтемелерін сақтайды және сипаттамалық деректерді координат қызметінің нәтижелерінен бөледі. Бұл іздеу көше мекенжайы бойынша іздемейді, меншік иелерін анықтамайды, меншік құқығын немесе шекараны растамайды, бағаламайды. Наварра мен Баск елінде бөлек Catastro жүйелері бар."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಆಸ್ತಿ ಮತ್ತು Catastro",
+            "description": "ಕ್ಯಾಡಾಸ್ಟ್ರಲ್ ಉಲ್ಲೇಖವನ್ನು ಸ್ಪೇನ್‌ನ ಸ್ಪಷ್ಟ ಆಸ್ತಿ ವಿವರ ಪತ್ರವಾಗಿ ಪರಿವರ್ತಿಸಿ. ಲಭ್ಯವಿದ್ದಾಗ ಸಾರ್ವಜನಿಕ ನೋಂದಾಯಿತ ಬಳಕೆ, ನಿರ್ಮಿತ ಪ್ರದೇಶ, ಪ್ಲಾಟ್ ಪ್ರದೇಶ ಮತ್ತು ನಿರ್ಮಾಣ ವರ್ಷದೊಂದಿಗೆ EPSG:4326 ರೇಖಾಂಶ ಮತ್ತು ಅಕ್ಷಾಂಶದ ಉಲ್ಲೇಖ ಬಿಂದುವನ್ನು ಹುಡುಕಿ. ಅಧಿಕೃತ ಮೂಲ ಲಿಂಕ್‌ಗಳನ್ನು ಉಳಿಸುತ್ತದೆ ಮತ್ತು ವಿವರಣಾತ್ಮಕ ಮಾಹಿತಿಯನ್ನು ನಿರ್ದೇಶಾಂಕ ಸೇವೆಯ ಫಲಿತಾಂಶಗಳಿಂದ ಪ್ರತ್ಯೇಕಿಸುತ್ತದೆ. ಈ ಹುಡುಕಾಟವು ಬೀದಿ ವಿಳಾಸದಿಂದ ಹುಡುಕುವುದಿಲ್ಲ, ಮಾಲೀಕರನ್ನು ಗುರುತಿಸುವುದಿಲ್ಲ, ಹಕ್ಕು ಅಥವಾ ಗಡಿಗಳನ್ನು ಪ್ರಮಾಣೀಕರಿಸುವುದಿಲ್ಲ, ಮೌಲ್ಯಮಾಪನ ಮಾಡುವುದಿಲ್ಲ ಅಥವಾ ಕಟ್ಟಡ ಅನುಮತಿಯನ್ನು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ. ನವಾರಾ ಮತ್ತು ಬಾಸ್ಕ್ ಪ್ರದೇಶಗಳಲ್ಲಿ ಪ್ರತ್ಯೇಕ Catastro ವ್ಯವಸ್ಥೆಗಳಿವೆ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 부동산 및 Catastro",
+            "description": "지적 참조번호를 입력해 스페인 부동산의 핵심 사실 요약표를 확인하세요. 제공되는 경우 공시 용도, 건축 면적, 필지 면적, 준공 연도와 함께 EPSG:4326 경도·위도 기준점을 조회합니다. 공식 출처 링크를 유지하며 설명 정보와 좌표 서비스 결과를 구분합니다. 도로명 주소 검색, 소유자 확인, 소유권 또는 경계 증명, 부동산 감정평가, 건축 허가 확인 기능은 제공하지 않습니다. 나바라와 바스크 지방은 별도의 Catastro 체계를 사용합니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos turtas ir Catastro",
+            "description": "Paverskite kadastro nuorodą į aiškią Ispanijos nekilnojamojo turto duomenų kortelę. Patikrinkite viešai įregistruotą paskirtį, užstatytą plotą, sklypo plotą ir statybos metus, kai jie pateikiami, taip pat EPSG:4326 ilgumos ir platumos atskaitos tašką. Išsaugo oficialias nuorodas ir atskiria aprašomuosius faktus nuo koordinačių tarnybos rezultatų. Paieška neveikia pagal gatvės adresą, nenustato savininkų, nepatvirtina nuosavybės ar ribų, nevertina turto ir nepatvirtina statybos leidimų. Navara ir Baskų kraštas turi atskiras Catastro sistemas."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas īpašumi un Catastro",
+            "description": "Pārvērtiet kadastra atsauci skaidrā Spānijas nekustamā īpašuma datu lapā. Pārbaudiet publiski reģistrēto lietošanas veidu, apbūvēto platību, zemesgabala platību un būvniecības gadu, ja tie ir pieejami, kā arī EPSG:4326 garuma un platuma atskaites punktu. Saglabā oficiālās avotu saites un nošķir aprakstošos faktus no koordinātu pakalpojuma rezultātiem. Meklēšana nedarbojas pēc ielas adreses, neidentificē īpašniekus, neapliecina īpašumtiesības vai robežas, nevērtē īpašumu un neapstiprina būvatļaujas. Navarrai un Basku zemei ir atsevišķas Catastro sistēmas."
+          },
+          "mk-MK": {
+            "subtitle": "Имоти и Catastro во Шпанија",
+            "description": "Претворете катастарска референца во јасен информативен лист за имот во Шпанија. Проверете јавно евидентирана намена, изградена површина, површина на парцела и година на градба кога се достапни, плус референтна точка со географска должина и ширина EPSG:4326. Ги зачувува официјалните линкови и ги раздвојува описните факти од резултатите на координатниот сервис. Пребарувањето не работи по улична адреса, не ги открива сопствениците, не потврдува сопственост или граници, не проценува имот и не потврдува градежни дозволи. Навара и Баскија имаат посебни Catastro системи."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ വസ്തുവും Catastro",
+            "description": "കഡാസ്ട്രൽ റഫറൻസ് ഉപയോഗിച്ച് സ്പെയിനിലെ വസ്തുവിന്റെ വ്യക്തമായ വിവരപ്പട്ടിക തയ്യാറാക്കുക. ലഭ്യമാണെങ്കിൽ പൊതുവായി രേഖപ്പെടുത്തിയ ഉപയോഗം, നിർമ്മിത വിസ്തീർണ്ണം, പ്ലോട്ട് വിസ്തീർണ്ണം, നിർമ്മാണ വർഷം എന്നിവയും EPSG:4326 രേഖാംശവും അക്ഷാംശവും അടങ്ങിയ റഫറൻസ് പോയിന്റും പരിശോധിക്കുക. ഔദ്യോഗിക ഉറവിട ലിങ്കുകൾ നിലനിർത്തുകയും വിവരണാത്മക വിവരങ്ങളെ കോർഡിനേറ്റ് ഫലങ്ങളിൽ നിന്ന് വേർതിരിക്കുകയും ചെയ്യുന്നു. തെരുവ് വിലാസം വഴി തിരയാനോ, ഉടമകളെ കണ്ടെത്താനോ, ഉടമസ്ഥാവകാശമോ അതിരുകളോ സാക്ഷ്യപ്പെടുത്താനോ, മൂല്യനിർണ്ണയം നടത്താനോ കഴിയില്ല. നവാരയിലും ബാസ്ക് മേഖലയിലും പ്രത്യേക Catastro സംവിധാനങ്ങളാണ് ഉള്ളത്."
+          },
+          "mn-MN": {
+            "subtitle": "Испани үл хөдлөх ба Catastro",
+            "description": "Кадастрын лавлагаагаар Испани дахь үл хөдлөх хөрөнгийн тодорхой мэдээллийн хуудсыг гаргаарай. Боломжтой үед нийтэд бүртгэлтэй зориулалт, барилгын талбай, газрын талбай, баригдсан он болон EPSG:4326 уртраг, өргөргийн лавлах цэгийг шалгана уу. Албан ёсны эх сурвалжийн холбоосыг хадгалж, тайлбар мэдээллийг координатын үйлчилгээний үр дүнгээс ялгана. Гудамжны хаягаар хайхгүй, өмчлөгчийг тогтоохгүй, өмчлөл болон хил заагийг баталгаажуулахгүй, үнэлгээ хийхгүй, барилгын зөвшөөрөл батлахгүй. Наварра болон Баскийн нутаг тусдаа Catastro системтэй."
+          },
+          "mr-IN": {
+            "subtitle": "स्पेन मालमत्ता आणि Catastro",
+            "description": "कॅडस्ट्रल संदर्भावरून स्पेनमधील मालमत्तेची स्पष्ट माहितीपत्रिका मिळवा. उपलब्ध असल्यास नोंदवलेला वापर, बांधकाम क्षेत्रफळ, भूखंड क्षेत्रफळ आणि बांधकाम वर्ष तसेच EPSG:4326 रेखांश व अक्षांश संदर्भ बिंदू पहा. अधिकृत स्रोत दुवे जपते आणि वर्णनात्मक तथ्ये निर्देशांक सेवेच्या निकालांपासून वेगळी ठेवते. ही तपासणी रस्त्याच्या पत्त्यावरून शोधत नाही, मालकांची ओळख पटवत नाही, मालकी किंवा सीमा प्रमाणित करत नाही, मालमत्तेचे मूल्यमापन करत नाही किंवा बांधकाम परवानगीची खात्री देत नाही. नावारा आणि बास्क प्रदेशात स्वतंत्र Catastro प्रणाली आहेत."
+          },
+          "ms-MY": {
+            "subtitle": "Hartanah & Catastro Sepanyol",
+            "description": "Tukarkan rujukan kadaster kepada helaian fakta hartanah yang jelas untuk Sepanyol. Semak kegunaan awam berdaftar, keluasan binaan, keluasan lot dan tahun pembinaan jika tersedia, bersama titik rujukan longitud dan latitud EPSG:4326. Pautan sumber rasmi dikekalkan dan fakta deskriptif dibezakan daripada hasil perkhidmatan koordinat. Carian ini tidak mencari mengikut alamat jalan, mengenal pasti pemilik, mengesahkan hak milik atau sempadan, menilai hartanah atau mengesahkan kelulusan perancangan. Navarra dan Negara Basque mempunyai sistem Catastro berasingan."
+          },
+          "my-MM": {
+            "subtitle": "စပိန်အိမ်ခြံမြေ Catastro",
+            "description": "ကာဒက်စထရယ် အကိုးအကားဖြင့် စပိန်နိုင်ငံရှိ အိမ်ခြံမြေဆိုင်ရာ ရှင်းလင်းသော အချက်အလက်စာရွက်ကို ရယူပါ။ ရရှိနိုင်ပါက မှတ်ပုံတင်ထားသော အသုံးပြုမှု၊ အဆောက်အအုံဧရိယာ၊ မြေကွက်ဧရိယာနှင့် ဆောက်လုပ်သည့်နှစ်အပြင် EPSG:4326 လောင်ဂျီကျုနှင့် လတ္တီကျု ရည်ညွှန်းအမှတ်ကို ရှာဖွေပါ။ တရားဝင်အရင်းအမြစ်လင့်ခ်များကို ထိန်းသိမ်းထားပြီး ဖော်ပြချက်နှင့် ကိုဩဒိနိတ်ရလဒ်ကို ခွဲခြားဖော်ပြသည်။ လမ်းလိပ်စာဖြင့် ရှာဖွေခြင်း၊ ပိုင်ရှင်ဖော်ထုတ်ခြင်း၊ ပိုင်ဆိုင်မှု သို့မဟုတ် နယ်နိမိတ်အတည်ပြုခြင်းနှင့် တန်ဖိုးဖြတ်ခြင်း မပြုလုပ်ပါ။ နာဗားရာနှင့် ဘတ်စ်ခ်ဒေသတွင် သီးခြား Catastro စနစ်များ ရှိသည်။"
+          },
+          "nb-NO": {
+            "subtitle": "Eiendom og Catastro i Spania",
+            "description": "Gjør en matrikkelreferanse om til et tydelig faktaark for eiendom i Spania. Slå opp offentlig registrert bruk, bebygd areal, tomteareal og byggeår når det er tilgjengelig, samt et referansepunkt med lengde- og breddegrad i EPSG:4326. Beholder offisielle kildelenker og skiller beskrivende fakta fra koordinattjenestens resultater. Oppslaget søker ikke på gateadresse, identifiserer ikke eiere, bekrefter ikke hjemmel eller grenser, verdsetter ikke eiendom og bekrefter ikke byggetillatelse. Navarra og Baskerland har egne Catastro-systemer."
+          },
+          "nl-NL": {
+            "subtitle": "Spaans vastgoed en Catastro",
+            "description": "Zet een kadastrale referentie om in een heldere vastgoedfiches voor Spanje. Raadpleeg het openbaar geregistreerde gebruik, bebouwde oppervlakte, perceeloppervlakte en bouwjaar indien beschikbaar, plus een referentiepunt met EPSG:4326 lengte- en breedtegraad. Officiële bronlinks blijven behouden en beschrijvende gegevens worden gescheiden van coördinaatresultaten. Deze raadpleging zoekt niet op straatadres, identificeert geen eigenaren, certificeert geen eigendom of grenzen, taxeert niet en bevestigt geen bouwvergunningen. Navarra en Baskenland hebben aparte Catastro-systemen."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਜਾਇਦਾਦ ਅਤੇ Catastro",
+            "description": "ਕੈਡਸਟ੍ਰਲ ਹਵਾਲੇ ਨੂੰ ਸਪੇਨ ਦੀ ਜਾਇਦਾਦ ਦੀ ਸਪਸ਼ਟ ਜਾਣਕਾਰੀ ਸ਼ੀਟ ਵਿੱਚ ਬਦਲੋ। ਉਪਲਬਧ ਹੋਣ 'ਤੇ ਜਨਤਕ ਦਰਜ ਵਰਤੋਂ, ਨਿਰਮਾਣ ਖੇਤਰਫਲ, ਪਲਾਟ ਖੇਤਰਫਲ ਅਤੇ ਉਸਾਰੀ ਸਾਲ ਦੇ ਨਾਲ EPSG:4326 ਲੰਬਕਾਰ ਤੇ ਵਿਥਕਾਰ ਦਾ ਹਵਾਲਾ ਬਿੰਦੂ ਦੇਖੋ। ਅਧਿਕਾਰਤ ਸਰੋਤ ਲਿੰਕ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ ਅਤੇ ਵਰਣਨਾਤਮਕ ਤੱਥਾਂ ਨੂੰ ਕੋਆਰਡੀਨੇਟ ਸੇਵਾ ਦੇ ਨਤੀਜਿਆਂ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਇਹ ਖੋਜ ਗਲੀ ਦੇ ਪਤੇ ਨਾਲ ਨਹੀਂ ਲੱਭਦੀ, ਮਾਲਕਾਂ ਦੀ ਪਛਾਣ ਨਹੀਂ ਕਰਦੀ, ਮਾਲਕੀ ਜਾਂ ਹੱਦਾਂ ਦੀ ਤਸਦੀਕ ਨਹੀਂ ਕਰਦੀ, ਮੁੱਲਾਂਕਣ ਨਹੀਂ ਕਰਦੀ ਅਤੇ ਉਸਾਰੀ ਮਨਜ਼ੂਰੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੀ। ਨਵਾਰਾ ਅਤੇ ਬਾਸਕ ਦੇਸ਼ ਵਿੱਚ ਵੱਖਰੇ Catastro ਸਿਸਟਮ ਹਨ।"
+          },
+          "pl-PL": {
+            "subtitle": "Hiszpania: domy i Catastro",
+            "description": "Zamień numer katastralny w przejrzystą kartę danych nieruchomości w Hiszpanii. Sprawdź publicznie wpisane przeznaczenie, powierzchnię zabudowy, powierzchnię działki i rok budowy, gdy są dostępne, oraz punkt odniesienia z długością i szerokością geograficzną EPSG:4326. Zachowuje oficjalne linki źródłowe i oddziela dane opisowe od wyników usługi współrzędnych. Wyszukiwanie nie działa po adresie ulicy, nie wskazuje właścicieli, nie poświadcza własności ani granic, nie wycenia nieruchomości i nie potwierdza pozwoleń budowlanych. Nawarra i Kraj Basków mają odrębne systemy Catastro."
+          },
+          "pt-BR": {
+            "subtitle": "Imóveis e Catastro na Espanha",
+            "description": "Transforme uma referência cadastral em uma ficha clara de dados de imóvel na Espanha. Consulte o uso público registrado, área construída, área do terreno e ano de construção quando disponíveis, além de um ponto de referência em longitude e latitude EPSG:4326. Mantém os links oficiais e separa fatos descritivos dos resultados de coordenadas. A consulta não pesquisa por endereço de rua, não identifica proprietários, não certifica titularidade ou divisas, não avalia o imóvel nem confirma licenças urbanísticas. Navarra e País Basco utilizam sistemas de Catastro próprios."
+          },
+          "pt-PT": {
+            "subtitle": "Imóveis e Catastro em Espanha",
+            "description": "Converta uma referência cadastral numa ficha clara de dados de imóvel em Espanha. Consulte o uso público registado, a área construída, a área do lote e o ano de construção quando disponíveis, bem como um ponto de referência em longitude e latitude EPSG:4326. Preserva ligações oficiais e distingue factos descritivos dos resultados do serviço de coordenadas. A consulta não pesquisa por morada, não identifica proprietários, não certifica titularidade ou estremas, não avalia o imóvel nem confirma licenças urbanísticas. Navarra e País Basco têm sistemas de Catastro distintos."
+          },
+          "ro-RO": {
+            "subtitle": "Imobile și Catastro în Spania",
+            "description": "Transformați o referință cadastrală într-o fișă clară a proprietății din Spania. Verificați destinația publică înregistrată, suprafața construită, suprafața parcelei și anul construcției, când sunt disponibile, plus un punct de referință cu longitudine și latitudine EPSG:4326. Păstrează sursele oficiale și separă datele descriptive de rezultatele serviciului de coordonate. Căutarea nu funcționează după adresă, nu identifică proprietari, nu certifică titlul sau limitele, nu evaluează imobilul și nu confirmă autorizații de construire. Navarra și Țara Bascilor au sisteme Catastro separate."
+          },
+          "ru-RU": {
+            "subtitle": "Недвижимость и Catastro",
+            "description": "Преобразуйте кадастровый номер в наглядную карточку объекта недвижимости в Испании. Проверяйте публично зарегистрированное назначение, площадь застройки, площадь участка и год постройки при наличии, а также опорную точку с долготой и широтой EPSG:4326. Ссылки на официальные источники сохраняются, а описательные сведения отделяются от данных координатного сервиса. Поиск не работает по почтовому адресу, не раскрывает владельцев, не удостоверяет право собственности или границы, не оценивает объект и не подтверждает разрешения на строительство. Наварра и Страна Басков используют отдельные системы Catastro."
+          },
+          "sk-SK": {
+            "subtitle": "Nehnuteľnosti, Catastro (ES)",
+            "description": "Premeňte katastrálnu referenciu na prehľadný informačný list o nehnuteľnosti v Španielsku. Zistite verejne evidované využitie, zastavanú plochu, výmeru parcely a rok výstavby, ak sú dostupné, plus referenčný bod so zemepisnou dĺžkou a šírkou EPSG:4326. Zachováva oficiálne odkazy a odlišuje opisné údaje od výsledkov služby súradníc. Vyhľadávanie nepodporuje hľadanie podľa adresy, neurčuje vlastníkov, nepotvrdzuje vlastníctvo ani hranice, neoceňuje nehnuteľnosť a nepotvrdzuje stavebné povolenia. Navarra a Baskicko majú samostatné systémy Catastro."
+          },
+          "sl-SI": {
+            "subtitle": "Nepremičnine in Catastro (ES)",
+            "description": "Pretvorite katastrsko referenco v pregleden list podatkov o nepremičnini v Španiji. Preverite javno vpisano rabo, pozidano površino, površino parcele in leto gradnje, kadar so na voljo, ter referenčno točko z zemljepisno dolžino in širino EPSG:4326. Ohranja uradne povezave in loči opisne podatke od rezultatov koordinatne storitve. Poizvedba ne išče po uličnem naslovu, ne razkriva lastnikov, ne potrjuje lastništva ali mej, ne ocenjuje vrednosti in ne potrjuje gradbenih dovoljenj. Navara in Baskija uporabljata ločena sistema Catastro."
+          },
+          "so-SO": {
+            "subtitle": "Guryaha iyo Catastro Spain",
+            "description": "U beddel tixraaca dhulka xaashi cad oo xogta hantida ee Spain. Raadi isticmaalka guud ee diiwaangashan, bedka dhismaha, bedka dhulka iyo sannadka la dhisay marka la heli karo, oo ay weheliso bar tixraac ah oo leh dhigaha iyo loolka EPSG:4326. Waxay ilaalisaa xiriiriyeyaasha rasmiga ah waxayna kala saartaa xogta qeexidda iyo natiijooyinka adeegga isuduwaha. Baaritaankani kuma raadiyo cinwaanka waddada, ma aqoonsado milkiilayaasha, ma xaqiijiyo lahaanshaha ama xuduudaha, ma qiimeeyo hantida mana xaqiijiyo oggolaanshaha dhismaha. Navarra iyo Gobolka Basque waxay leeyihiin nidaamyo Catastro oo gaar ah."
+          },
+          "sq-AL": {
+            "subtitle": "Pronat dhe Catastro në Spanjë",
+            "description": "Ktheni një referencë kadastrale në një fletë të qartë të dhënash prone për Spanjën. Kontrolloni përdorimin publik të regjistruar, sipërfaqen e ndërtuar, sipërfaqen e parcelës dhe vitin e ndërtimit kur janë të disponueshme, plus një pikë referimi me gjatësi dhe gjerësi gjeografike EPSG:4326. Ruan lidhjet zyrtare dhe dallon faktet përshkruese nga rezultatet e shërbimit të koordinatave. Kërkimi nuk bëhet me adresë rruge, nuk identifikon pronarët, nuk certifikon pronësinë ose kufijtë, nuk vlerëson pronën dhe nuk konfirmon lejet e ndërtimit. Navarra dhe Vendi Bask kanë sisteme të veçanta Catastro."
+          },
+          "sr-RS": {
+            "subtitle": "Некретнине и Catastro Шпаније",
+            "description": "Претворите катастарску референцу у прегледан лист података о некретнини у Шпанији. Проверите јавно уписану намену, изграђену површину, површину парцеле и годину градње када су доступни, уз референтну тачку географске дужине и ширине EPSG:4326. Чува званичне линкове и раздваја описне чињенице од резултата сервиса координата. Претрага не ради по уличној адреси, не открива власнике, не потврђује својину ни границе, не процењује вредност нити потврђује грађевинске дозволе. Навара и Баскија имају посебне Catastro системе."
+          },
+          "sv-SE": {
+            "subtitle": "Fastigheter & Catastro Spanien",
+            "description": "Omvandla en fastighetsreferens till ett tydligt faktablad för en fastighet i Spanien. Slå upp offentligt registrerad användning, byggnadsarea, tomtarea och byggår när det finns, samt en referenspunkt med longitud och latitud i EPSG:4326. Officiella källänkar bevaras och beskrivande fakta skiljs från koordinattjänstens resultat. Uppslaget söker inte på gatuadress, identifierar inte ägare, intygar inte äganderätt eller gränser, värderar inte fastigheten och bekräftar inte bygglov. Navarra och Baskien använder separata Catastro-system."
+          },
+          "sw-TZ": {
+            "subtitle": "Mali na Catastro ya Uhispania",
+            "description": "Badilisha rejeleo la kadastrali kuwa karatasi wazi ya taarifa za mali nchini Uhispania. Tafuta matumizi yaliyosajiliwa hadharani, eneo lililojengwa, eneo la kiwanja na mwaka wa ujenzi vinapopatikana, pamoja na nukta ya marejeleo ya longitudo na latitudo EPSG:4326. Huhifadhi viungo rasmi na hutofautisha ukweli wa maelezo na matokeo ya huduma ya majira. Uchunguzi hautafuti kwa anwani ya mtaa, hautambui wamiliki, hauthibitishi umiliki au mipaka, hauthamini mali wala kuthibitisha vibali vya ujenzi. Navarra na Basque zina mifumo tofauti ya Catastro."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் சொத்து & Catastro",
+            "description": "நில அளவைக் குறிப்பு எண்ணை ஸ்பெயின் சொத்துக்கான தெளிவான விவரத் தாளாக மாற்றவும். கிடைக்கும்போது பொதுப் பதிவு செய்யப்பட்ட பயன்பாடு, கட்டடப் பரப்பளவு, நிலப் பரப்பளவு, கட்டப்பட்ட ஆண்டு மற்றும் EPSG:4326 தீர்க்கரேகை, அட்சரேகை குறிப்புப் புள்ளியைப் பெறவும். அதிகாரப்பூர்வ இணைப்புகளைப் பேணி, விளக்கத் தகவல்களை ஆயத்தொலைவுச் சேவை முடிவுகளிலிருந்து பிரிக்கிறது. தெரு முகவரி தேடல், உரிமையாளர் அடையாளம், உரிமை அல்லது எல்லைச் சான்றிதழ், சொத்து மதிப்பீடு அல்லது கட்டட அனுமதி உறுதிப்படுத்தல் ஆகியவை இதில் இல்லை. நவாரா மற்றும் பாஸ்க் பகுதிகளில் தனி Catastro அமைப்புகள் உள்ளன."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ ఆస్తి & Catastro",
+            "description": "కాడాస్ట్రల్ రిఫరెన్స్‌ను స్పెయిన్ ఆస్తి స్పష్టమైన సమాచార పత్రంగా మార్చండి. అందుబాటులో ఉన్నప్పుడు నమోదిత వినియోగం, నిర్మిత విస్తీర్ణం, ప్లాట్ విస్తీర్ణం మరియు నిర్మాణ సంవత్సరంతో పాటు EPSG:4326 రేఖాంశం మరియు అక్షాంశం రిఫరెన్స్ పాయింట్‌ను తనిఖీ చేయండి. అధికారిక మూల లింక్‌లను ఉంచుతుంది మరియు వివరణాత్మక వాస్తవాలను కోఆర్డినేట్ సేవా ఫలితాల నుండి వేరు చేస్తుంది. వీధి చిరునామా ద్వారా శోధించడం, యజమానులను గుర్తించడం, యాజమాన్యం లేదా సరిహద్దులను ధృవీకరించడం, విలువ కట్టడం లేదా నిర్మాణ అనుమతిని నిర్ధారించడం జరగదు. నవారా మరియు బాస్క్ ప్రాంతాలకు ప్రత్యేక Catastro వ్యవస్థలు ఉన్నాయి."
+          },
+          "th-TH": {
+            "subtitle": "อสังหาฯ สเปนและ Catastro",
+            "description": "แปลงรหัสอ้างอิงที่ดินเป็นเอกสารข้อมูลอสังหาริมทรัพย์ที่ชัดเจนสำหรับสเปน ค้นหาประเภทการใช้งานที่จดทะเบียนสาธารณะ พื้นที่สิ่งปลูกสร้าง พื้นที่แปลงที่ดิน และปีที่ก่อสร้างเมื่อมีข้อมูล พร้อมจุดอ้างอิงลองจิจูดและละติจูดแบบ EPSG:4326 โดยรักษาลิงก์แหล่งข้อมูลทางการและแยกข้อเท็จจริงเชิงบรรยายออกจากผลลัพธ์พิกัด การค้นหานี้ไม่รองรับการค้นหาตามที่อยู่ถนน ไม่ระบุเจ้าของ ไม่รับรองกรรมสิทธิ์หรือแนวเขต ไม่ประเมินราคา และไม่ยืนยันใบอนุญาตก่อสร้าง ทั้งนี้ นาวาร์ราและแคว้นบาสก์ใช้ระบบ Catastro แยกต่างหาก"
+          },
+          "tl": {
+            "subtitle": "Ari-arian at Catastro sa Spain",
+            "description": "Gawing malinaw na fact sheet ng ari-arian sa Spain ang isang cadastral reference. Hanapin ang pampublikong nakatalang gamit, sukat ng gusali, sukat ng lote, at taon ng pagtatayo kapag mayroon, kasama ang reference point na may EPSG:4326 longitude at latitude. Pinapanatili ang opisyal na mga link at pinaghihiwalay ang mga deskriptibong detalye mula sa resulta ng coordinate service. Hindi ito naghahanap gamit ang address ng kalye, hindi tumutukoy ng may-ari, hindi nagpapatunay ng titulo o hangganan, hindi nagtatasa ng halaga, at hindi nagkukumpirma ng permit sa pagtatayo. May hiwalay na sistemang Catastro ang Navarra at Basque Country."
+          },
+          "tr-TR": {
+            "subtitle": "İspanya emlak ve Catastro",
+            "description": "Kadastro referansını İspanya için net bir gayrimenkul bilgi formuna dönüştürün. Mevcut olduğunda kamuya kayıtlı kullanım türünü, yapı alanını, parsel alanını ve yapım yılını, ayrıca EPSG:4326 boylam ve enlem referans noktasını sorgulayın. Resmî kaynak bağlantılarını korur ve tanımlayıcı bilgileri koordinat servisi sonuçlarından ayırır. Bu sorgu sokak adresine göre arama yapmaz, malikleri belirlemez, mülkiyet veya sınırları belgelemez, değerleme yapmaz ve imar iznini doğrulamaz. Navarra ve Bask Bölgesi ayrı Catastro sistemleri kullanır."
+          },
+          "uk-UA": {
+            "subtitle": "Нерухомість і Catastro Іспанії",
+            "description": "Перетворіть кадастровий номер на зрозумілу інформаційну картку об'єкта нерухомості в Іспанії. Перевіряйте публічно зареєстроване призначення, площу забудови, площу ділянки та рік будівництва за наявності, а також опорну точку з довготою та широтою EPSG:4326. Офіційні посилання зберігаються, а описові факти відокремлюються від результатів сервісу координат. Пошук не працює за вуличною адресою, не визначає власників, не засвідчує право власності чи межі, не оцінює майно та не підтверджує дозволи на забудову. Наварра та Країна Басків мають окремі системи Catastro."
+          },
+          "ur": {
+            "subtitle": "سپین جائیداد اور Catastro",
+            "description": "کیڈسٹرل حوالہ نمبر کو اسپین میں جائیداد کی واضح معلوماتی شیٹ میں تبدیل کریں۔ دستیاب ہونے پر عوامی طور پر درج استعمال، تعمیراتی رقبہ، پلاٹ کا رقبہ اور تعمیر کا سال دیکھیں، نیز EPSG:4326 طول بلد اور عرض بلد کا حوالہ نقطہ حاصل کریں۔ سرکاری ذرائع کے لنکس برقرار رکھتا ہے اور وضاحتی حقائق کو کوآرڈینیٹ سروس کے نتائج سے الگ رکھتا ہے۔ یہ تلاش گلی کے پتے سے تلاش نہیں کرتی، مالکان کی شناخت نہیں کرتی، ملکیت یا حدود کی تصدیق نہیں کرتی، قیمت کا تخمینہ نہیں لگاتی اور تعمیراتی اجازت کی تصدیق نہیں کرتی۔ ناوارا اور باسک ملک میں الگ Catastro نظام ہیں۔"
+          },
+          "vi-VN": {
+            "subtitle": "Bất động sản & Catastro TBN",
+            "description": "Chuyển mã tham chiếu địa chính thành bảng thông tin bất động sản rõ ràng tại Tây Ban Nha. Tra cứu mục đích sử dụng công khai, diện tích xây dựng, diện tích thửa đất và năm xây dựng khi có, kèm điểm tham chiếu kinh độ và vĩ độ EPSG:4326. Giữ nguyên liên kết nguồn chính thức và tách biệt dữ liệu mô tả với kết quả dịch vụ tọa độ. Công cụ không tìm theo địa chỉ đường phố, không xác định chủ sở hữu, không chứng nhận quyền sở hữu hay ranh giới, không định giá và không xác nhận giấy phép xây dựng. Navarra và Xứ Basque dùng hệ thống Catastro riêng."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙房产与Catastro查询",
+            "description": "将地籍编号转化为清晰的西班牙房产信息表。可查询公开登记的用途、建筑面积、宗地面积和建造年份（如有），以及标注为EPSG:4326经纬度的参考坐标点。保留官方来源链接，并将描述性事实与坐标服务结果明确区分。本查询不支持按街道地址搜索、识别业主、证明产权或界址、房产估值或确认规划施工许可。纳瓦拉与巴斯克地区采用独立的Catastro地籍系统。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙房產與Catastro查詢",
+            "description": "將地籍編號轉化為清晰的西班牙物業資訊表。可查詢公開登記的用途、建築面積、地塊面積和建造年份（如有），以及標示為EPSG:4326經緯度的參考座標點。保留官方來源連結，並將描述性事實與座標服務結果明確區分。本查詢不支援按街道地址搜尋、識別業主、證明業權或地界、物業估值或確認規劃施工許可。納瓦拉與巴斯克地區採用獨立的Catastro地籍系統。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙房產與Catastro查詢",
+            "description": "將地籍編號轉換為清晰的西班牙不動產資訊表。可查詢公開登記的用途、建築面積、地塊面積與建造年份（如有），以及標示為EPSG:4326經緯度的參考座標點。保留官方來源連結，並將描述性事實與座標服務結果明確區分。本查詢不支援依街道地址搜尋、識別所有權人、證明產權或地界、不動產估價或確認建築許可。納瓦拉與巴斯克地區採用獨立的Catastro地籍系統。"
           }
         }
       }
@@ -110,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "catastro-pro",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "homepage": "https://aiplugins.megawebs.com/plugins/catastro-pro",
   "repository": "https://github.com/samihalawa/catastro-pro"
 }
