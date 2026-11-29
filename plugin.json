@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Look up public property facts in Spain (inmuebles y Catastro de España) by cadastral reference: recorded use, area, construction year and reference coordinates when available.",
   "extensions": {
@@ -16,7 +16,7 @@
           "Look up Spanish property 2749704YJ0624N0001DI and cite the official cadastral facts.",
           "Consulta las coordenadas de 2749704YJ0624N y distingue longitud, latitud y referencia de parcela."
         ],
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "displayName": "Spain Property & Catastro",
         "logo": "./assets/logo.png",
         "longDescription": "Turn a cadastral reference into a clear property fact sheet for Spain (España). Look up public recorded use, built area, parcel area and construction year when available, plus a reference point labelled as EPSG:4326 longitude and latitude. Keep official source links and distinguish descriptive facts from coordinate-service results. The lookup does not search by street address, identify owners, certify title or boundaries, value property or confirm planning permission. Navarra and the Basque Country use separate cadastral systems.",
@@ -358,7 +358,7 @@
   ],
   "license": "MIT",
   "name": "catastro-pro",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/catastro-pro",
   "repository": "https://github.com/samihalawa/catastro-pro"
 }
